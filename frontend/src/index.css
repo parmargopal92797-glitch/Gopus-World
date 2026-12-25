@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #020604;
+  --surface: #08100b;
+  --border: #17231b;
+  --text-primary: #f5fff8;
+  --text-secondary: #87938b;
+  --success: #55ef92;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: #020604;
+}
+
+body {
+  min-width: 320px;
+  font-family: 'IBM Plex Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+::selection {
+  background: rgba(85, 239, 146, 0.22);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020604;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: #183120;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2c5a39;
+}
+
+@layer base {
+  * { border-color: var(--border); }
+}

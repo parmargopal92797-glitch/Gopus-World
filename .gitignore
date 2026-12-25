@@ -1,0 +1,23 @@
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / frontend build output
+node_modules/
+frontend/node_modules/
+build/
+dist/
+frontend/build/
+
+# Local tooling and OS files
+.DS_Store
+Thumbs.db
